@@ -1,0 +1,10 @@
+# ProofLedger example policy
+# Users do not need this file for basic usage. Agents can run with zero config.
+
+acceptance:
+  - id: claims-have-evidence
+    description: Every final claim must be linked to at least one evidence item.
+  - id: tests-recorded
+    description: If code changed, record the test/build command output.
+  - id: docs-recorded
+    description: If docs changed, record the changed doc files.

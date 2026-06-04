@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.coverage/
+.proofledger/
+PROOFLEDGER.md
+*.log
+.DS_Store
